@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>21点游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>21点游戏</h1>
+    <div id="game-area">
+        <div id="player-hand" class="hand">
+            <h2>玩家手牌</h2>
+            <div class="cards"></div>
+            <p>点数: <span id="player-score">0</span></p>
+        </div>
+        <div id="dealer-hand" class="hand">
+            <h2>庄家手牌</h2>
+            <div class="cards"></div>
+            <p>点数: <span id="dealer-score">0</span></p>
+        </div>
+        <div id="controls">
+            <button id="deal-button">发牌</button>
+            <button id="hit-button" disabled>要牌</button>
+            <button id="stand-button" disabled>停牌</button>
+        </div>
+        <p id="message"></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
